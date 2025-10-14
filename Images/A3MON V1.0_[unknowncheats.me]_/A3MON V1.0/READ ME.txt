@@ -1,0 +1,32 @@
+BYPASS CHEATPUNCH - Not neccessary, but highly reccommended 
+
+1. Install Take Ownership.reg included with hack
+2. Navigate to C:\Windows\System32\drivers\etc
+3. Right-Click "hosts" and click "Take Ownership"
+4. Edit the file with your favorite text editor
+5. Add the line: 127.0.0.1 gsin256345.elasticbeanstalk.com
+6. Save the file
+7. Reboot for good measure
+
+
+INSTALL HACK:
+
+1. Navigate to this file locataion:
+	C:\Program Files (x86)\Steam\SteamApps\common\Rust\legacy\rust_Data\Managed
+
+2. Save a copy of the Assembly-CSharp.dll in the Managed folder somewhere safe
+
+3. Replace the Assembly-CSharp.dll with the one included in this hack
+
+4. Load Rust and Hack!
+
+
+HOW TO USE:
+
+F2 = Open hack Window. MUST RIGHT CLICK BUTTONS, LEFT CLICK DOESN'T WORK
+F6 = Blueprint Unlocker
+C = Radar toggle
+X = Aimbot toggle
+0 = Turns Walls + Ceilings Off; 2 = Ceilings On; 3 = foundations OFF; 1 = EVERYTHING ON
+Hold Space when fly mode is activated to fly, but don't hold on for too long or you will be kicked
+from the server by facepunch (nothing we can do about that)
